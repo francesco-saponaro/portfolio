@@ -37,12 +37,14 @@ export const WORK: Job[] = [
     time: "2024 – now",
     org: "Zumbat Hub",
     role: "Full-stack and app developer",
-    text: "The developer the company comes to for everything: web platforms, mobile apps, backends and integrations, for clients in e-commerce, food, utilities and internal tools. I make the technical calls and work with clients on scope.",
+    text: "The developer the company comes to for web platforms, mobile apps, back ends and integrations, for clients in e-commerce, food, utilities and internal tools. I decide the structure, data model and deployment of each product, aiming to keep the changes we expect cheap to make, and I work with clients on scope.",
     points: [
       "Built the core frontend of a large e-commerce platform in Next.js and TypeScript.",
-      "Specified and built a demand and inventory planning SaaS for a direct-sales company: weekly planning grids, its own commercial calendar, warehouse and pallet rules.",
+      "Specified and built a demand and inventory planning SaaS for a direct-sales company: weekly planning grids, its own commercial calendar, warehouse and pallet rules. MongoDB because customer files arrive in many layouts, with the business rules in tested code.",
       "Building forecasting and warehouse dashboards for a second client, with automatic stock balancing between warehouses.",
+      "Built a WhatsApp booking assistant for barbers on the Claude API. Every booking is validated in code before it's saved, so the bot can't create a wrong one, and a benchmark suite and a daily automatic training run catch regressions before release.",
       "Rebuilt the company's flagship mobile app from Flutter to Expo and shipped it on the App Store, Google Play and Huawei AppGallery.",
+      "Set up CI so lint, types and tests run on every pull request, and fixed slow pages and queries by measuring first, then fixing the cause.",
     ],
   },
   {
@@ -50,7 +52,7 @@ export const WORK: Job[] = [
     time: "2022 – 2024",
     org: "Houseplus Innovation",
     role: "Full-stack developer",
-    text: "Frontend and backend work on the platform of an AI company that helps real-estate professionals value properties and read where the market is going.",
+    text: "Built and maintained the web apps of a proptech company that uses machine learning for property valuations and market forecasts: React and TypeScript front ends and Node.js services, from feature to production.",
   },
 ];
 
@@ -59,7 +61,7 @@ export const TONES: Tone[] = ["mint", "tangerine", "sky", "butter", "lilac"];
 
 export const HOW: Array<{ tone: Tone; title: string; text: string }> = [
   { tone: "mint", title: "Think it through first", text: "I work out the data model and the architecture before I write code. It is what keeps a product solid when the pace picks up." },
-  { tone: "tangerine", title: "Plain, tested code", text: "Strict TypeScript, every input checked at the edge, tests against a real database, CI on every push. Code a colleague can pick up on day one." },
+  { tone: "tangerine", title: "Plain, tested code", text: "Tests first, strict TypeScript, every input checked at the edge, and every change through CI and a pull request. Code a colleague can pick up on day one." },
   { tone: "sky", title: "Coding agents, with judgment", text: "I use coding agents every day. I write the spec, give them the context, review every diff and own what ships." },
 ];
 

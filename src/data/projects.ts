@@ -14,6 +14,32 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    slug: "crypto-atlas",
+    name: "Crypto Atlas",
+    summary:
+      "A cryptographic inventory. It scans servers with a TLS probe and Nmap, stores the results as CycloneDX 1.6, and scores each application's readiness. Tests written first (about 220), every outside input checked with zod, and lint, types, tests and a secret scan on each commit and in CI.",
+    stack: ["TypeScript", "Hono", "PostgreSQL", "Drizzle", "zod", "React"],
+    repo: "https://github.com/francesco-saponaro/crypto-atlas",
+    year: 2026,
+    image: {
+      src: "/work/crypto-atlas.webp",
+      alt: "Crypto Atlas's servers screen: eight lab servers, worst first, with the TLS versions each accepts, whether it is quantum-safe, its certificate and which scanner saw it.",
+    },
+  },
+  {
+    slug: "agent-guardrails",
+    name: "agent-guardrails",
+    summary:
+      "Open-source rules for AI coding agents in a repo: no work on main, every change through a pull request, tests first, strict types, no hidden CI failures, and model output checked in code. With CI templates for GitHub and GitLab and a checker script with its own tests.",
+    stack: ["Agent Skills", "Node.js", "GitHub Actions"],
+    repo: "https://github.com/francesco-saponaro/agent-guardrails",
+    year: 2026,
+    image: {
+      src: "/work/agent-guardrails.webp",
+      alt: "The agent-guardrails checker run on Crypto Atlas: 18 guardrails in place, 0 missing, 1 to look at.",
+    },
+  },
+  {
     slug: "nightshift",
     name: "Nightshift",
     summary:
